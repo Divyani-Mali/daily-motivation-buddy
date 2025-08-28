@@ -1,0 +1,53 @@
+# Core LangChain
+langchain
+langchain-core
+langgraph   # For stateful graphs/workflows
+
+# OpenAI Integration (optional if you test OpenAI models)
+langchain-openai
+openai
+
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+# Data & Utils
+pandas
+requests
+
+# Web/App Framework (for deployment later)
+flask        # lightweight API
+fastapi      # (optional) more scalable API
+uvicorn      # needed if you use FastAPI
+
+streamlit
+flask-cors
+plotly
+
+# create a new venv
+# python -m venv myvenv
+#activate venv
+#myvenv\Scripts\Activate
+
+# pip install -r requirements.txt'''
+
+
+
+#python backend/app.py
+# streamlit run frontend/frontend.py
+
+
+
